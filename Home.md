@@ -19,8 +19,8 @@ Your crock pot is not smart enough? No worries, this mod will turn it into smart
 - 2. Advanced cooking assist, removing recipes that you can't possibly craft with current ingredients in!
 
 #### Currently mode has two options:
-1. lock uncooked, enabled by default. This option adds a 'recipe lock' simillar to the one in crafting menu, once you cooked an item, the lock disappears and hovering over the dish in the list will show it's hunger/health/sanity values. You may disable and enable it at any time, the progress of cooking will be saved
-2. Invert controller - by default craftpot scrollbar works with left wiggle (right wiggle used to move items around), checking invert controller makes it work with right wiggle (left wiggle used to move items around). 
+- 1. lock uncooked, enabled by default. This option adds a 'recipe lock' simillar to the one in crafting menu, once you cooked an item, the lock disappears and hovering over the dish in the list will show it's hunger/health/sanity values. You may disable and enable it at any time, the progress of cooking will be saved
+- 2. Invert controller - by default craftpot scrollbar works with left wiggle (right wiggle used to move items around), checking invert controller makes it work with right wiggle (left wiggle used to move items around). 
 
 There's still a long way to go, but I'm planning to port it to DST after a couple more important issues are implemented in.
 
