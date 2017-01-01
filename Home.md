@@ -15,8 +15,7 @@ Your crock pot is not smart enough? No worries, this mod will turn it into smart
 
 #### What's comming up:
 - 1. Recipes will change colors according to the ingredients you have in inventory, if you can cook an item, it'll be painted green;
-- 2. DST porting;
-- 3. Advanced cooking assist, removing recipes that you can't possibly craft with current ingredients in!
+- 2. Advanced cooking assist, removing recipes that you can't possibly craft with current ingredients in!
 
 #### Currently mode has only one option:
 1. lock uncooked, enabled by default. This option adds a 'recipe lock' simillar to the one in crafting menu, once you cooked an item, the lock disappears and hovering over the dish in the list will show it's hunger/health/sanity values. You may disable and enable it at any time, the progress of cooking will be saved
